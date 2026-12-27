@@ -215,6 +215,7 @@ button {
   }
   .nav-right {
     gap: 16px;
+    padding: 0 10px;
   }
 
   .menu {
@@ -227,6 +228,7 @@ button {
     display: block;
   }
   .hero-wrapper {
+    margin-top: 22px;
     flex-direction: column;
   }
   .hero-wrapper img {
