@@ -1,0 +1,265 @@
+@import url(https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;800;900&display=swap);
+
+:root {
+  --qizil: #d42b39;
+  --och-qizil: #dc3845;
+  --qora-title: #282525;
+  --och-qora-text: #5d5656;
+  --kulrang: #918889;
+  --oq: #fff;
+  --menu: #fff;
+}
+
+.dark {
+  --och-qizil: #db4d59;
+  --qora-title: #f3f2f2;
+  --och-qora-text: #c2bdbd;
+  --oq: #251819;
+  --menu: #2f2223;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body {
+  background-color: var(--oq);
+}
+a {
+  text-decoration: none;
+  color: var(--qora-title);
+}
+
+.container {
+  width: 90%;
+  max-width: 1140px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.navbar {
+  width: 100%;
+  height: 72px;
+  display: flex;
+  align-items: center;
+}
+
+.nav-bigbox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.nav-right {
+  display: flex;
+  gap: 48px;
+}
+.menu {
+  display: flex;
+  gap: 48px;
+}
+.hidden {
+  display: none;
+}
+span {
+  color: var(--och-qizil);
+}
+/* .link {} */
+
+button {
+  border: none;
+  background: none;
+}
+
+/* .moonbtn {} */
+/* .sunbtn {} */
+
+.black-menubtn {
+  display: none;
+}
+.white-menubtn {
+  display: none;
+}
+/* ====================Hero Section============================ */
+
+.hero-wrapper {
+  margin-top: 198px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+.hero-textbox {
+  max-width: 450px;
+}
+.hero-title {
+  margin-bottom: 16px;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 40px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: var(--qora-title);
+}
+.hero-text {
+  margin-bottom: 48px;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 15px;
+  line-height: 1.5;
+  letter-spacing: 0%;
+  color: var(--och-qora-text);
+}
+.red-btn {
+  background-color: var(--och-qizil);
+  color: white;
+  width: 204px;
+  height: 64px;
+  opacity: 1;
+  border-radius: 64px;
+}
+/* ==================Main First==================*/
+.main-first-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.h2-title {
+  max-width: 205px;
+  margin-top: 72px;
+  margin-bottom: 56px;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 24px;
+  line-height: 1.5;
+  letter-spacing: 0%;
+  text-align: center;
+  color: var(--qora-title);
+}
+.main-first-boxes {
+  display: flex;
+  gap: 128px;
+  flex-wrap: wrap;
+}
+.little-box {
+  width: 148px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.little-box-title {
+  margin-top: 12px;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: var(--qora-title);
+}
+.text {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 1.5;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-top: 10px;
+  color: var(--och-qora-text);
+}
+/* =======================Second Section=========================== */
+.second-wrapper {
+  margin-top: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 88px;
+}
+.second-textbox {
+  max-width: 372px;
+}
+.second-title {
+  max-width: 235px;
+  text-align: start;
+  margin-bottom: 24px;
+}
+.second-text {
+  max-width: 372px;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0%;
+  color: var(--och-qora-text);
+  margin-bottom: 40px;
+}
+.second-btn {
+  width: 215px;
+  height: 56px;
+}
+
+/* Telefon versiyasi */
+@media (max-width: 900px) {
+  body {
+    width: px;
+  }
+  .navbar {
+    height: 56px;
+  }
+  .nav-right {
+    gap: 16px;
+  }
+
+  .menu {
+    display: none;
+  }
+  .black-menubtn {
+    display: block;
+  }
+  .white-menubtn {
+    display: block;
+  }
+  .hero-wrapper {
+    flex-direction: column;
+  }
+  .hero-wrapper img {
+    width: 320px;
+  }
+  .hero-wrapper {
+    flex-direction: column;
+  }
+  .hero-textbox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .hero-title{
+    font-size: 30px;
+    text-align: center;
+  }
+
+  .second-wrapper {
+    flex-direction: column;
+  }
+  .second-wrapper img {
+    width: 280px;
+  }
+  .second-textbox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .main-first-boxes {
+    justify-content: center;
+  }
+  .h2-title{
+    text-align: center;
+  }
+}
