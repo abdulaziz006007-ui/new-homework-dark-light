@@ -24,7 +24,7 @@
   box-sizing: border-box;
   font-family: "Poppins", sans-serif;
 }
-html{
+html {
   scroll-behavior: smooth;
 }
 body {
@@ -153,6 +153,7 @@ button {
   flex-wrap: wrap;
 }
 .little-box {
+  background-color: var(--menu);
   width: 148px;
   display: flex;
   flex-direction: column;
@@ -207,6 +208,105 @@ button {
 .second-btn {
   width: 215px;
   height: 56px;
+}
+
+/* ==================================Third section===================================== */
+
+.main-third-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main-third-boxes {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  max-width: 680px;
+}
+.box-for-gifts {
+  box-shadow: 0px 4px 24px 0px #301d1e1a;
+  background-color: var(--menu);
+  border-radius: 12px;
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px;
+}
+.heart {
+  width: 17px;
+  height: 15px;
+}
+.heartbtn {
+  cursor: pointer;
+  margin-top: -4px;
+  margin-right: -4px;
+  margin-bottom: -12px;
+  margin-left: auto;
+}
+
+.cost {
+  margin-right: auto;
+}
+/* ==================================fourth section============================================ */
+
+.main-fourth-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main-fourth-boxes {
+  display: flex;
+  gap: 64px;
+  flex-wrap: wrap;
+  max-width: 840px;
+}
+.fourth-gift-box {
+  box-shadow: 0px 4px 24px 0px #301d1e1a;
+  background-color: var(--menu);
+  width: 230px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.redcircle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding-top: 16px;
+  padding-bottom: 14px;
+  background-color: #dc3845;
+  border-bottom-left-radius: 50%;
+  border-bottom-right-radius: 50%;
+}
+.redtitle {
+  margin-top: 20px;
+}
+
+.gold {
+  cursor: pointer;
+  background-color: #dc3845;
+  margin-left: auto;
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: -15px;
+}
+.golden {
+  width: 17px;
+  height: 15px;
+}
+.gold2{
+  width: 25px;
+  height: 20px;
 }
 
 /*======================= Telefon versiyasi================================= */
@@ -288,6 +388,12 @@ button {
   }
 
   .main-first-boxes {
+    justify-content: center;
+  }
+  .main-third-boxes {
+    justify-content: center;
+  }
+  .main-fourth-boxes {
     justify-content: center;
   }
 
