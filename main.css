@@ -8,6 +8,8 @@
   --kulrang: #918889;
   --oq: #fff;
   --menu: #fff;
+  --menu2: #dc3845;
+  --menu3: #2f2223;
 }
 
 .dark {
@@ -16,6 +18,8 @@
   --och-qora-text: #c2bdbd;
   --oq: #251819;
   --menu: #2f2223;
+  --menu2: #2f2223;
+  --menu3: #dc3845;
 }
 
 * {
@@ -153,7 +157,7 @@ button {
   flex-wrap: wrap;
 }
 .little-box {
-  background-color: var(--menu);
+  background-color: var(--oq);
   width: 148px;
   display: flex;
   flex-direction: column;
@@ -304,9 +308,121 @@ button {
   width: 17px;
   height: 15px;
 }
-.gold2{
+.gold2 {
   width: 25px;
   height: 20px;
+}
+.nuqtalar {
+  margin-top: 48px;
+}
+/* =================================fifth section===================================== */
+
+.red-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 65px;
+  margin-top: 128px;
+  border-radius: 32px;
+  width: 90%;
+  background: var(--menu2);
+  margin-left: auto;
+  margin-right: auto;
+  padding: 29px;
+  flex-wrap: wrap;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+.inp {
+  width: 264px;
+  height: 55px;
+  border-radius: 64px;
+  outline: none;
+  border: none;
+  padding-left: 24px;
+  background: var(--oq);
+}
+.inp::placeholder {
+  color: var(--kulrang);
+}
+.wish-title {
+  color: #fff;
+}
+.message-btn {
+  width: 175px;
+  height: 55px;
+  border-radius: 64px;
+  background: var(--menu3);
+  color: #fff;
+}
+/* ===========================footer============================ */
+.foot-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 147px;
+  margin-top: 72px;
+  justify-content: center;
+  width: 100%;
+}
+
+.foot-title {
+  margin-top: 0;
+  text-align: start;
+}
+
+.foot-text {
+  line-height: 2.3;
+  text-align: start;
+  margin-top: 24px;
+}
+.foot-text1 {
+  text-align: start;
+  margin-top: 24px;
+}
+.green-ball {
+  margin-top: 44px;
+}
+.services {
+  white-space: nowrap;
+}
+
+.available {
+  white-space: nowrap;
+  display: flex;
+  flex-direction: column;
+}
+.pm-img {
+  margin-top: 24px;
+  margin-bottom: 13px;
+  width: 100px;
+  height: 30px;
+}
+.as-img {
+  width: 100px;
+  height: 30px;
+}
+.redball {
+  margin-left: -160px;
+  margin-top: 57px;
+  height: 140px;
+}
+.bedimcode {
+  text-align: center;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: #918889;
+  margin-bottom: 48px;
+  margin-top: -9px;
 }
 
 /*======================= Telefon versiyasi================================= */
@@ -396,8 +512,48 @@ button {
   .main-fourth-boxes {
     justify-content: center;
   }
+  .nuqtalar {
+    display: none;
+  }
 
   .h2-title {
     text-align: center;
+  }
+  .red-wrapper {
+    background-color: var(--menu2);
+  }
+  .message-btn {
+    width: 264px;
+  }
+  .convert {
+    width: 200px;
+  }
+
+  .foot-wrapper {
+    flex-direction: column;
+    gap: 32px;
+    align-items: start;
+    
+  }
+  .footer-sec{
+    overflow: hidden;
+  }
+  .green-ball {
+    margin-bottom: -155px;
+    margin-left: 200px;
+  }
+  .logo-side {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+  }
+  .redball {
+    margin-left: 300px;
+    margin-right: 0px;
+    margin-top: -200px;
+    height: 140px;
+  }
+  .bedimcode{
+    margin-top: 80px;
   }
 }
